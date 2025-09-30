@@ -1,0 +1,6 @@
+KNN Classification — Iris Dataset
+--------------------------------
+Best K: 1
+Best Accuracy: 0.9667
+Confusion Matrix:
+[[10, 0, 0], [0, 10, 0], [0, 1, 9]]
